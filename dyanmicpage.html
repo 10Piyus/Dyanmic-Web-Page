@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dynamic Web Page using JavaScript</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 20px;
+        }
+
+        button {
+            padding: 10px;
+            margin-top: 10px;
+        }
+
+        #output {
+            margin-top: 20px;
+            padding: 10px;
+            border: 2px solid black;
+            width: 300px;
+        }
+    </style>
+
+    <script>
+        function showResult() {
+
+            // Taking input
+            let num = document.getElementById("number").value;
+
+            let result = "";
+
+            // Conditional Logic
+            if (num > 0) {
+                result += "<h3>Number is Positive</h3>";
+            }
+            else if (num < 0) {
+                result += "<h3>Number is Negative</h3>";
+            }
+            else {
+                result += "<h3>Number is Zero</h3>";
+            }
+
+            // Loop Example
+            result += "<b>Multiplication Table:</b><br>";
+
+            for (let i = 1; i <= 10; i++) {
+                result += num + " × " + i + " = " + (num * i) + "<br>";
+            }
+
+            // Using innerHTML
+            document.getElementById("output").innerHTML = result;
+        }
+
+        // Event Example
+        function changeColor() {
+            document.body.style.backgroundColor = "lightblue";
+        }
+    </script>
+</head>
+
+<body>
+
+    <h1>Dynamic Web Page using JavaScript</h1>
+
+    <!-- Input -->
+    Enter a Number:
+    <input type="number" id="number">
+
+    <br><br>
+
+    <!-- Event Handling -->
+    <button onclick="showResult()">
+        Show Result
+    </button>
+
+    <button onclick="changeColor()">
+        Change Background Color
+    </button>
+
+    <!-- Output -->
+    <div id="output"></div>
+
+</body>
+</html>
